@@ -4,36 +4,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My To-Do List</title>
+    <title>Pricing Plans</title>
     <link rel="stylesheet" href="style.css">
     <script src="app.js" defer></script>
 </head>
 <body>
 
-    <div class="container">
-        <h1>My To-Do List</h1>
-        <p class="subtitle">Organize your day, one task at a time.</p>
+<section class="pricing">
+    <h2>Choose Your Plan</h2>
+    <p class="subtitle">Select the best plan for you</p>
 
-        <form id="taskForm">
-            <input type="text" id="taskInput"
-                placeholder="Enter your task..." required>
-            <button type="submit">Add Task</button>
-        </form>
+    <div class="toggle">
+        <button class="active" data-period="monthly">
+            Monthly
+        </button>
+        <button data-period="yearly">
+            <button class="active" data-period="monthly"
+        aria-pressed="true">Monthly</button>
 
-        <p id="counter">0 tasks remaining</p>
-
-        <div class="filters">
-            <button type="button" data-filter="all">All</button>
-            <button type="button" data-filter="active">Active</button>
-            <button type="button" data-filter="done">Done</button>
-        </div>
-
-        <ul id="taskList"></ul>
-
-        <button type="button" id="clearCompleted">
-            Clear Completed
+<button data-period="yearly"
+        aria-pressed="false">Yearly</button>
+            Yearly
         </button>
     </div>
+
+    <div class="plans">
+
+        <article class="card">
+            <h3>Basic Plan</h3>
+            <h2 class="price"
+                data-monthly="199"
+                data-yearly="1999">₹199</h2>
+            <p class="period">per month</p>
+            <ul>
+                <li>Basic Features</li>
+                <li>Email Support</li>
+                <li>1 User Account</li>
+            </ul>
+            <button class="choose">Choose Plan</button>
+        </article>
+
+        <article class="card popular">
+            <span class="ribbon">POPULAR</span>
+            <h3>Standard Plan</h3>
+            <h2 class="price"
+                data-monthly="399"
+                data-yearly="3999">₹399</h2>
+            <p class="period">per month</p>
+            <ul>
+                <li>All Basic Features</li>
+                <li>Priority Support</li>
+                <li>5 User Accounts</li>
+            </ul>
+            <button class="choose">Choose Plan</button>
+        </article>
+
+        <article class="card">
+            <h3>Premium Plan</h3>
+            <h2 class="price"
+                data-monthly="699"
+                data-yearly="6999">₹699</h2>
+            <p class="period">per month</p>
+            <ul>
+                <li>All Standard Features</li>
+                <li>24/7 Support</li>
+                <li>Unlimited Users</li>
+            </ul>
+            <button class="choose">Choose Plan</button>
+        </article>
+
+    </div>
+</section>
 
 </body>
 </html>
